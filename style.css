@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+}
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("assets/sposi.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.card {
+  max-width: 600px;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 70px;
+  margin-bottom: 10px;
+}
+
+.date {
+  font-size: 20px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.text {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: white;
+  color: black;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.small {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
